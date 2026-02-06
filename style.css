@@ -1,0 +1,152 @@
+
+body {
+    background-color: #e4cddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif
+
+}
+
+    body.dark-mode {
+        background-color: #363f44;
+    }
+
+#toggle-theme {
+    font-family: 'verdana';
+    margin: 16px 0;
+    padding: 5px 15px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background-color: #2a3034;
+    color: #efcb69;
+    transition: background-color 0.4, color 0,4, transform 0.1 ease;
+}
+
+#toggle-theme:hover {
+    background-color: #414e53;
+}
+
+#toggle-theme:active {
+    transform: scale(0.96);
+}
+
+body.dark-mode #toggle-theme {
+    font-family: 'verdana';
+    background-color: #e4cddd;
+    color: #5782a6;
+}
+
+body.dark-mode #toggle-theme:hover{
+    background-color: #726ca8;
+}
+
+body.dark-mode h1 {
+    color: #efcb69;
+}
+
+body.dark-mode .calculator {
+    background-color: #c4b9de;
+}
+
+body.dark-mode #display {
+    background-color: #f7f5fb;
+    color: #414e53;
+}
+
+body.dark-mode button {
+    background-color: #efcb69;
+    color: #414e53;
+}
+
+body.dark-mode button:hover {
+    background-color: #de634d
+}
+
+h1{
+   color: #C64863; 
+}
+
+.calculator {
+    background-image: url(fundo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+    width: 300px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+
+#display{
+    width: 100%;
+    box-sizing: border-box;
+    height: 60px;
+    border: none;
+    border-radius: 6px;
+    background-color: #5782a6;
+    color: #FDFDF5;
+    text-align: right;
+    font-size: 25px;
+    margin-bottom: 16px;
+    
+}
+
+.box-buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+button{
+    border: none;
+    height: 60px;
+    border-radius: 6px;
+    font-size: 20px;
+    background-color: #726ca8;
+    color: #e4cddd;
+}
+
+button:hover{
+    background-color: #9a87c6;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.btn-zero{
+    grid-column: 1 / 3;
+}
+
+.btn-result{
+    grid-row: 4 / 6;
+    height: 100%;
+    grid-column: 4;
+}
+
+.theme-switch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#pokemon-theme {
+    width: 120px;
+    margin-bottom: -10px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+
+}
+
+body.dark-mode #pokemon-theme {
+    width: 150px;
+    margin-bottom: -45px;
+    transform: translateY(-4px);
+}
